@@ -771,10 +771,11 @@ function ContactFooter({ processModeActive }: { processModeActive: boolean }) {
 
 // Main LandingPage component
 export function LandingPage({ processModeActive }: LandingPageProps) {
-  const { ref: heroRef, inView: heroInView } = useInView(0.01);
+  const { ref: heroRef } = useInView(0.01);
 
   return (
     <main>
+      <Navbar processModeActive={processModeActive} />
       {/* Hero */}
       <section
         ref={heroRef}

@@ -37,7 +37,6 @@ type ButtonState = 'default' | 'hover' | 'active' | 'disabled';
 const BUTTON_STATES: ButtonState[] = ['default', 'hover', 'active', 'disabled'];
 
 function ColorSwatch({ color }: { color: typeof COLORS[0] }) {
-  const isLight = ['#FAF7F1', '#F2EEE3', '#FFFFFF', '#C9D4BD', '#EBD3C2', '#E7DCC6'].includes(color.hex);
   return (
     <div
       className="rounded-2xl overflow-hidden border"
